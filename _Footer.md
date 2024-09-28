@@ -1,0 +1,1 @@
+francium-Σ is part of Project Francium. Read more [here](https://github.com/Wolfyre243/Project-Francium)
